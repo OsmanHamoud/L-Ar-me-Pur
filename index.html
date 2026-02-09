@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Arôme Pur - Djibouti | Soo dhawow</title>
+    <meta name="description" content="Découvrez L'Arôme Pur à Djibouti, votre refuge pour un café artisanal et des pâtisseries. Soo dhawow!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-coffee"></i> L'Arôme Pur
+            </a>
+            
+            <button class="mobile-toggle" aria-label="Menu principal">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-primary small">Réserver</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Basculer le thème">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="subtitle">Soo dhawow - Bienvenue</span>
+            <h1>L'Art du Café à Djibouti</h1>
+            <p>Au cœur de la ville, découvrez un espace chaleureux où l'arôme du café fraîchement torréfié rencontre l'hospitalité djiboutienne.</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn-primary">Voir le menu</a>
+                <a href="about.html" class="btn-secondary">Notre histoire</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features / Specialties -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="tagline">Dhadhan Fiican (Goût Excellent)</span>
+                <h2>Nos Spécialités</h2>
+                <p>Une sélection artisanale pour éveiller vos sens dès le matin, préparée avec passion.</p>
+            </div>
+            <div class="grid-3">
+                <div class="feature-card fade-in">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-coffee"></i></div>
+                        <h3>Café de Spécialité</h3>
+                        <p>Grains d'Éthiopie sélectionnés et torréfiés localement pour une saveur inégalée.</p>
+                    </div>
+                </div>
+                <div class="feature-card fade-in delay-100">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-bread-slice"></i></div>
+                        <h3>Pâtisseries Maison</h3>
+                        <p>Préparées chaque jour : croissants, sabayas et gâteaux.</p>
+                    </div>
+                </div>
+                <div class="feature-card fade-in delay-200">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-leaf"></i></div>
+                        <h3>Ambiance Heron</h3>
+                        <p>Un espace climatisé et paisible pour la détente ou le travail à Djibouti.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Favorites Section -->
+    <section class="favorites section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="tagline">Nos Incontournables</span>
+                <h2>Les Favoris du Mois</h2>
+                <p>Découvrez les produits les plus aimés par notre communauté locale.</p>
+            </div>
+            <div class="grid-4">
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80')">
+                        <span class="price-tag">800 FDJ</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cappuccino Art</h3>
+                        <p>Mousse onctueuse</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=800&q=80')">
+                        <span class="price-tag">400 FDJ</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Croissant Doré</h3>
+                        <p>100% Beurre</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80')">
+                        <span class="price-tag">900 FDJ</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Iced Latte</h3>
+                        <p>Rafraîchissant</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=600&q=80')">
+                        <span class="price-tag">800 FDJ</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cheesecake</h3>
+                        <p>Aux fruits rouges</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-2">
+                <a href="menu.html" class="btn-secondary">Voir tout le menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="tagline">Avis Clients</span>
+                <h2>Ce qu'ils disent de nous</h2>
+            </div>
+            <div class="grid-3">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Enfin un café digne de ce nom à Djibouti ! L'ambiance est incroyable et le service est au top."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Client">
+                        <h4>Ahmed H.</h4>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Le meilleur endroit pour travailler ou se détendre. Leurs croissants sont comme à Paris."</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Client">
+                        <h4>Sarah M.</h4>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>"J'adore venir ici le matin. Le café éthiopien est parfaitement torréfié. Soo dhawow !"</p>
+                    <div class="client-info">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Client">
+                        <h4>Moussa K.</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Instants Partagés</span>
+                <h2>L'Expérience en Images</h2>
+                <p>Découvrez l'atmosphère unique de L'Arôme Pur, entre tradition et modernité.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&q=80&w=800" alt="Intérieur du Café">
+                    <div class="gallery-overlay">
+                        <span>L'Atmosphère</span>
+                    </div>
+                </div>
+                <div class="gallery-item tall">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800" alt="Latte Art">
+                    <div class="gallery-overlay">
+                        <span>Notre Savoir-faire</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=800" alt="Détails Café">
+                    <div class="gallery-overlay">
+                        <span>Art du Grain</span>
+                    </div>
+                </div>
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=1200" alt="Partage">
+                    <div class="gallery-overlay">
+                        <span>Partage & Convivialité</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&q=80&w=800" alt="Détails">
+                    <div class="gallery-overlay">
+                        <span>L'Instant Pur</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" alt="Ambiance">
+                    <div class="gallery-overlay">
+                        <span>Vibe Locale</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter section-padding bg-dark text-white">
+        <div class="container newsletter-container">
+            <div class="newsletter-content">
+                <h2>Rejoignez notre communauté</h2>
+                <p>Recevez nos offres exclusives et invitaitons à nos événements de dégustation.</p>
+            </div>
+            <form class="newsletter-form" action="https://formspree.io/f/xpqjwrwv" method="POST">
+                <input type="email" name="newsletter_email" placeholder="Votre email" required>
+                <button type="submit" class="btn-primary">S'abonner</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Teaser Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+             <div class="cta-box">
+                <div class="cta-content">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80" alt="Latte Art" class="cta-img">
+                    <div class="cta-text">
+                        <h3>Petit Déjeuner Djiboutien</h3>
+                        <p>Commencez la journée avec notre formule spéciale : Café + Pâtisserie pour 1000 FDJ.</p>
+                        <a href="contact.html" class="btn-primary">Nous contacter</a>
+                        <a href="menu.html" class="btn-secondary" style="color: var(--text-color); border-color: var(--text-color);">Voir la carte</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="process section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="tagline">Notre Savoir-Faire</span>
+                <h2>De la Grain à la Tasse</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step fade-in-up">
+                    <div class="step-number">01</div>
+                    <div class="step-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Sélection</h3>
+                    <p>Nous choisissons les meilleurs grains d'Éthiopie et du Yémen.</p>
+                </div>
+                <div class="process-step fade-in-up delay-100">
+                    <div class="step-number">02</div>
+                    <div class="step-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Torréfaction</h3>
+                    <p>Une torréfaction artisanale locale pour révéler tous les arômes.</p>
+                </div>
+                <div class="process-step fade-in-up delay-200">
+                    <div class="step-number">03</div>
+                    <div class="step-icon"><i class="fas fa-mug-hot"></i></div>
+                    <h3>Dégustation</h3>
+                    <p>Préparé avec précision par nos baristas experts pour vous.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal"><i class="fas fa-times"></i></span>
+            <div class="modal-header">
+                <h2>Réserver une Table</h2>
+                <p>Assurez-vous d'avoir la meilleure place chez L'Arôme Pur.</p>
+            </div>
+            <form class="reservation-form" action="https://formspree.io/f/xpqjwrwv" method="POST">
+                <div class="form-group">
+                    <label>Informations Personnelles</label>
+                    <input type="text" name="full_name" placeholder="Nom complet" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Téléphone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Détails de la Visite</label>
+                    <div class="form-row">
+                        <input type="date" name="date" required>
+                        <input type="time" name="time" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="number" name="guests" placeholder="Nombre de personnes" min="1" required>
+                </div>
+                <button type="submit" class="btn-primary full-width">Confirmer la Réservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact & Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-mug-hot"></i> L'Arôme Pur
+                    </div>
+                    <p>Votre refuge quotidien à Djibouti pour des moments authentiques.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu du jour</a></li>
+                        <li><a href="about.html">Notre histoire</a></li>
+                        <li><a href="about.html#producers">Nos producteurs</a></li>
+                        <li><a href="#">Événements</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Horaires</h4>
+                    <ul>
+                        <li><span>Sam - Jeu</span> <span>07:00 - 22:00</span></li>
+                        <li><span>Vendredi</span> <span>16:00 - 23:00</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Place Menelik, Djibouti Centre</li>
+                        <li><i class="fas fa-phone"></i> +253 21 35 00 00</li>
+                        <li><i class="fas fa-envelope"></i> hello@arome-djibouti.com</li>
+                    </ul>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 L'Arôme Pur Djibouti. Mahadsanid.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
